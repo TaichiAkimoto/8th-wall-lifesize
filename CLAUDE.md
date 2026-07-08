@@ -1,7 +1,29 @@
+## 現在のステータス
+
+**最終更新**: 2026-07-08 (Session 1) | **repo**: [8th-wall-lifesize](https://github.com/TaichiAkimoto/8th-wall-lifesize)
+
+**構造**: 8th Wall OSS (MIT) の SLAM absolute scale + onBeforeRun プリロード + clone() instant summon の3層アーキテクチャ
+**検証**: ar-menu / naiken-ar / sam-3d-golf の3プロジェクトで実機検証済みパターンの合成（本リポジトリ自体の実機検証は pending）
+**配信**: GitHub Pages or Firebase Hosting (静的SPA)。HTTPS 必須、app key 不要。
+
+### 直近セッション
+
+- **Session 1 (2026-07-08)**: 7エージェント並列探索 + リファレンス実装 + 理論レポート。詳細: [.claude/sessions/2026-07-08-lifesize-summon-established.md](.claude/sessions/2026-07-08-lifesize-summon-established.md)
+
+**全セッション索引**: [.claude/sessions/README.md](.claude/sessions/README.md)
+
+### 次にやること
+
+- 🔴 実機（Pixel 8 Pro）でキャリブレーション→召喚のフルフロー検証
+- 🔴 テスト用 GLB モデルを models/ に追加
+- 📝 他リポジトリ（ar-menu, naiken-ar 等）からの参照確認
+
+---
+
 # 8th Wall: 実物大インスタント召喚 (Life-Size Instant Summon)
 
 > **確立日**: 2026-07-08
-> **情報源**: Desktop `8th-wall-oss-reference.md` (101 agents, 39分 deep-research) +
+> **情報源**: `docs/8th-wall-oss-reference.md` (101 agents, 39分 deep-research) +
 > ar-menu / naiken-ar / sam-3d-golf の実装分析 +
 > Web 検索 (8th Wall 公式フォーラム・ドキュメント) +
 > Codex CLI セカンドオピニオン
